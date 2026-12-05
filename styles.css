@@ -63,3 +63,51 @@ table{width:100%;border-collapse:collapse;font-size:12px}th{color:var(--muted);f
 .burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:7px;padding:5px 9px}
 @media(max-width:900px){.top{padding:0 16px}.top nav{display:none;position:absolute;top:62px;inset-inline:0;background:#050907;flex-direction:column;padding:16px;border-bottom:1px solid var(--line)}.top nav.open{display:flex}.burger{display:block}
 .g3,.g2,.hero,.det{grid-template-columns:1fr}.side{grid-template-columns:1fr}.sb{display:flex;overflow:auto;gap:6px;border:0;border-bottom:1px solid var(--line);padding:10px}.sb .logo{display:none}.sb a{white-space:nowrap}.main{padding:24px 16px}.hero h1{font-size:34px}.msg.u{max-width:80%}}
+
+/* ---- fidelity pass 2: tuned against the PDF figures ---- */
+body{line-height:1.55}
+.top nav{gap:30px;font-size:14px;margin-inline-start:-40px}
+.top nav a.on{color:#cfd8d3}
+.wrap{max-width:1056px;padding-top:26px}
+h1{font-size:26px;line-height:1.2}
+.sub{margin-top:22px}
+input,select{padding:13px 12px}
+.card{padding:20px}
+.grid{gap:16px}
+.hero{grid-template-columns:1fr 440px;margin-top:44px;margin-bottom:74px;gap:36px}
+.hero h1{font-size:42px}.art{height:268px}
+.auth{max-width:462px;margin-top:40px}.auth .card,.card.auth{padding:28px 24px}
+.rc{padding:18px 20px}.rc .meta{margin:14px 0 16px;font-size:13px}.rc h3{margin:8px 0 0;font-size:16px}
+#rc{gap:12px}
+.flt{margin-bottom:22px}.flt .grid{gap:10px}.flt input,.flt select{margin:0}
+.cc .thumb{height:122px}.cc{padding:18px}.cc h3{margin:12px 0 4px}.cc .meta{margin:12px 0}
+.tl{padding:26px 26px 14px 46px}[dir=rtl] .tl{padding:26px 46px 14px 26px}
+.st{margin-bottom:38px}.st:before{inset-inline-start:-27px}.st:after{inset-inline-start:-23px;bottom:-38px}
+.st p{margin:10px 0 12px;font-size:13px}.st h3{font-size:16px;margin:10px 0 0}.st a{font-size:12px}
+.rmtop .card{padding:24px 22px;min-height:152px}.rmtop .bar{margin:16px 0 12px}
+.spc{padding:22px}.spc p.sub{margin:8px 0 16px;font-size:13px}
+.det .big{height:198px}.det .side-card{align-self:stretch;min-height:1000px}
+.chk{grid-template-columns:1fr 330px!important}.chk .summ{align-self:stretch}
+.kpi{padding:24px 20px}.kpi b{margin-top:16px}
+.video{height:372px}.lr-side{min-height:640px}.lesson{padding:14px 12px}
+.chat{max-width:680px}.msg{font-size:13px}
+.tkf{max-width:464px;margin:34px auto 0}.tkf h1{font-size:26px}
+/* dashboards */
+.side{grid-template-columns:211px 1fr;max-width:1010px}
+.sb{padding:50px 12px 22px}.sb .logo{margin-bottom:12px;font-size:15px}.sb a{padding:9px 12px;font-size:13px;margin-bottom:4px}
+.main{padding:52px 26px 80px}.main h1{font-size:26px}
+.main .hd{align-items:center}.btn.md{padding:12px 20px;font-size:13px}
+.main .card form,.mform{max-width:none}
+.bars{height:170px;margin:26px 0 10px}
+.tbl-flush{border-bottom-left-radius:0;border-bottom-right-radius:0;margin-bottom:-1px}
+.main .chip{font-size:11px;padding:4px 12px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.side{grid-template-columns:1fr}.chk{grid-template-columns:1fr!important}.top nav{margin:0}.det .side-card{min-height:0}.video{height:220px}.sb{padding:10px}}
+.top nav{font-size:13px;margin-inline-start:0;gap:30px}
+.rc{padding:16px 20px}.rc .meta{margin:12px 0 12px;font-size:12px}.rc h3{font-size:15px}
+.card h3{font-size:15px}.card p.sub{margin-top:12px}
+.st{margin-bottom:26px}.st:after{bottom:-26px}.st p{margin:8px 0 8px}.st h3{margin:8px 0 0;font-size:15px}
+.spc{padding:18px}.spc .ico{margin-bottom:10px}
+.hero+.sech+.grid .card{padding:18px}
+.cc{padding:16px}.cc .meta{margin:10px 0}
+.main h2{font-size:22px}.main .kpi{padding:22px 20px}table{font-size:13px}th{font-size:12px}
+.main .card{padding:22px}
